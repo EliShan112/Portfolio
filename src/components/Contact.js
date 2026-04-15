@@ -51,17 +51,11 @@ function Contact() {
               <p>Delhi, India</p>
             </div>
             <div className="social-links">
-              <a href="#" className="social-link" title="GitHub">
+              <a href="https://github.com/EliShan112" className="social-link" title="GitHub">
                 GH
               </a>
-              <a href="#" className="social-link" title="LinkedIn">
+              <a href="https://www.linkedin.com/in/eli-shan" className="social-link" title="LinkedIn">
                 LI
-              </a>
-              <a href="#" className="social-link" title="Twitter">
-                TW
-              </a>
-              <a href="#" className="social-link" title="Portfolio">
-                PF
               </a>
             </div>
           </div>
