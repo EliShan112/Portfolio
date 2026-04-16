@@ -10,7 +10,7 @@ function Projects() {
         "A full-stack AI chatbot web application with nextjs frontend, express backend, and MongoDB database with full authentication.",
       technologies: ["Next.js", "Express.js", "MongoDB", "Jwt", "tailwind"],
       image: "🛒",
-      link: "#",
+      link: "https://ai-god-seven.vercel.app",
     },
     {
       id: 2,
@@ -19,7 +19,7 @@ function Projects() {
         "A full-stack hotel booking application with nextjs frontend, express backend, and MongoDB database with full authentication.",
       technologies: ["Next.js", "Express.js", "MongoDB", "Jwt", "tailwind"],
       image: "🏨",
-      link: "#",
+      link: "https://homi-fy-theta.vercel.app/",
     },
     {
       id: 3,
